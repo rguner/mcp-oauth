@@ -1,0 +1,9 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://artifactory.turkcell.com.tr/artifactory/gradle-plugins-cache/' }
+        maven { url = 'https://artifactory.turkcell.com.tr/artifactory/virtual-maven' }
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'oauth-server'
